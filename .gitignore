@@ -3,4 +3,4 @@
 *.tfstate.*
 *.tfplan
 build/
-gitignore
+response.json
