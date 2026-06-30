@@ -38,4 +38,7 @@ resource "aws_lambda_function" "learning" {
   layers = [
     aws_lambda_layer_version.shared_utils.arn
   ]
+  lifecycle {
+    ignore_changes = [source_code_hash]
+  }
 }
